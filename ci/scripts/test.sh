@@ -34,6 +34,7 @@ build_dir="${2}"
 
 github_actions_group_begin "Test"
 pushd "${build_dir}/source"
+export ARROW_TEST_DATA="${build_dir}/source/testing/data"
 swift test
 popd
 github_actions_group_end
